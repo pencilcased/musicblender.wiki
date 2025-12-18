@@ -4,4 +4,8 @@ apple music python library: https://pypi.org/project/apple-music-python/
 
 lastfm python library: https://github.com/pylast/pylast
 
-cryptography python library: https://github.com/pyca/cryptography
+encrypting/encoding:
+
+* cryptography python library: https://github.com/pyca/cryptography
+
+* pyjwt python library: https://github.com/jpadilla/pyjwt
