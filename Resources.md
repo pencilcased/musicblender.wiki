@@ -1,8 +1,10 @@
-spotify python library: https://spotipy.readthedocs.io/en/2.25.1/
+apis:
 
-apple music python library: https://pypi.org/project/apple-music-python/
+* spotify python library: https://spotipy.readthedocs.io/en/2.25.1/
 
-lastfm python library: https://github.com/pylast/pylast
+* apple music python library: https://pypi.org/project/apple-music-python/
+
+* lastfm python library: https://github.com/pylast/pylast
 
 encrypting/encoding:
 
