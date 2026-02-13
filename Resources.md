@@ -4,7 +4,7 @@ apis:
 
 * apple music python library: https://pypi.org/project/apple-music-python/
 
-* apple music api reverse-engineered: https://blog.bomberfish.ca/2025/05/05/apple-music-api.html
+* apple music api reverse-engineered: https://bomberfish.ca/blog/apple-music-api (old: https://blog.bomberfish.ca/2025/05/05/apple-music-api.html)
 
 * lastfm python library: https://github.com/pylast/pylast
 
